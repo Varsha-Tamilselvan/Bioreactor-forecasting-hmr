@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hmr-forecast"
+version = "0.1.0"
+description = "Hyperbox Mixture Regression for bioreactor timestep forecasting"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "pandas>=2.0", "scikit-learn>=1.3", "joblib>=1.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "matplotlib>=3.6"]
+
+[tool.setuptools]
+packages = ["hmr_forecast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning"]
